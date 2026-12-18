@@ -4,6 +4,7 @@ A product order page that opens a prefilled WhatsApp message after the customer 
 The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.html` loads it from jsDelivr.
 
 ## Setup tutorial
+### Demo : https://irfanghuori.github.io/Order2WhatsAppp/
 
 ### 1. Set the store's WhatsApp number
 
