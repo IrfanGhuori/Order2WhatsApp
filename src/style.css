@@ -1,0 +1,591 @@
+/*!
+ * Order2WhatsApp  1.0.0  (https://github.com/IrfanGhuori/Order2WhatsAppp)
+ * Copyright 2026-2027 The Irfan Ghuori
+ * Licensed under MIT (https://github.com/IrfanGhuori/bootstrap-extra-7.8/blob/master/LICENSE)
+ */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color: #242824;
+    background: #f6f7f2;
+    font-family: "DM Sans", sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+}
+
+.site-header {
+    height: 82px;
+    padding: 0 7.3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e8e9e3;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #263d30;
+    font: 800 17px "Manrope", sans-serif;
+    letter-spacing: -0.8px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #263d30;
+    color: #f6f7f2;
+    font: 700 14px "Manrope", sans-serif;
+}
+
+.brand-light {
+    color: #738075;
+    font-weight: 500;
+}
+
+.header-note,
+.header-link {
+    font-size: 12px;
+}
+
+.header-note {
+    color: #858b83;
+}
+
+.header-link {
+    color: #334539;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.header-link span,
+.size-guide span {
+    margin-left: 4px;
+}
+
+main {
+    width: min(1120px, 85.4%);
+    margin: 0 auto;
+}
+
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 30px 0 24px;
+    color: #8b9088;
+    font-size: 11px;
+}
+
+.breadcrumbs a {
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover,
+.size-guide:hover,
+.site-footer a:hover {
+    color: #bc4b36;
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(350px, 0.8fr);
+    gap: clamp(48px, 8.3vw, 112px);
+    align-items: center;
+    padding-bottom: 64px;
+}
+
+.product-visual {
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+    background: #e9e5dc;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 0.91;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.image-label {
+    position: absolute;
+    z-index: 1;
+    top: 20px;
+    left: 20px;
+    padding: 9px 12px;
+    background: #f6f7f2;
+    color: #445348;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.image-caption {
+    position: absolute;
+    right: 20px;
+    bottom: 17px;
+    left: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: 10px;
+    text-shadow: 0 1px 5px #0008;
+}
+
+.caption-divider {
+    padding: 0 3px;
+    opacity: 0.7;
+}
+
+.product-details {
+    padding: 5px 0 0;
+}
+
+.eyebrow {
+    margin: 0 0 14px;
+    color: #7d877c;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+}
+
+.eyebrow span {
+    padding: 0 4px;
+}
+
+h1 {
+    margin: 0;
+    color: #28382e;
+    font: 600 clamp(39px, 4.5vw, 54px)/1.07 "Manrope", sans-serif;
+    letter-spacing: -2.7px;
+}
+
+.product-intro {
+    max-width: 390px;
+    margin: 17px 0 20px;
+    color: #777e76;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 21px;
+    border-bottom: 1px solid #e1e4dc;
+}
+
+.price {
+    color: #293a30;
+    font: 600 21px "Manrope", sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #718071;
+    font-size: 10px;
+}
+
+.availability span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #6a9c6f;
+}
+
+.option-group {
+    margin-top: 21px;
+}
+
+.option-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.option-label,
+.selected-value,
+.size-guide {
+    font-size: 11px;
+}
+
+.option-label {
+    color: #37453a;
+    font-weight: 600;
+}
+
+.selected-value,
+.size-guide {
+    color: #858a83;
+}
+
+.size-guide {
+    text-decoration: none;
+}
+
+.color-options,
+.size-options {
+    display: flex;
+    gap: 9px;
+}
+
+.color-swatch {
+    width: 27px;
+    height: 27px;
+    display: grid;
+    place-items: center;
+    padding: 3px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.color-swatch.is-selected {
+    border-color: #3b4e40;
+}
+
+.color-swatch span {
+    width: 19px;
+    height: 19px;
+    display: block;
+    border-radius: 50%;
+}
+
+.swatch-red {
+    background: #c7402f;
+}
+
+.swatch-black {
+    background: #252724;
+}
+
+.swatch-white {
+    border: 1px solid #d5d7cf;
+    background: #fff;
+}
+
+.size-group {
+    margin-top: 24px;
+}
+
+.size-options {
+    gap: 8px;
+}
+
+.size-option {
+    width: 44px;
+    height: 39px;
+    border: 1px solid #e0e2db;
+    background: transparent;
+    color: #5b625b;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: border-color 0.18s, background-color 0.18s, color 0.18s;
+}
+
+.size-option:hover {
+    border-color: #849185;
+}
+
+.size-option.is-selected {
+    border-color: #304337;
+    background: #304337;
+    color: #fff;
+}
+
+.selection-hint {
+    margin: 8px 0 0;
+    color: #92978f;
+    font-size: 10px;
+}
+
+.purchase-row {
+    display: flex;
+    gap: 11px;
+    margin-top: 24px;
+}
+
+.quantity-control {
+    height: 48px;
+    flex: 0 0 112px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: 1px solid #dfe2d9;
+}
+
+.quantity-control button {
+    width: 29px;
+    height: 100%;
+    border: 0;
+    background: transparent;
+    color: #4b584e;
+    font: 400 20px "DM Sans", sans-serif;
+    cursor: pointer;
+}
+
+.quantity-control input {
+    width: 28px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #354139;
+    font: inherit;
+    font-size: 12px;
+    text-align: center;
+    appearance: textfield;
+}
+
+.quantity-control input::-webkit-inner-spin-button,
+.quantity-control input::-webkit-outer-spin-button {
+    margin: 0;
+    appearance: none;
+}
+
+.whatsapp-field {
+    display: grid;
+    grid-template-columns: 1fr minmax(150px, 0.9fr);
+    align-items: center;
+    gap: 7px 12px;
+    margin-top: 21px;
+}
+
+.whatsapp-field label {
+    color: #37453a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.whatsapp-field input {
+    width: 100%;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #dfe2d9;
+    border-radius: 0;
+    background: #fbfcf8;
+    color: #354139;
+    font: inherit;
+    font-size: 11px;
+}
+
+.whatsapp-field p {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: #92978f;
+    font-size: 10px;
+}
+
+.btn-whatsapp {
+    min-width: 0;
+    height: 48px;
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 14px;
+    border: 0;
+    background: #263d30;
+    color: #fff;
+    font: 600 11px "DM Sans", sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+    background: #1d3125;
+}
+
+.btn-whatsapp svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.btn-whatsapp > span {
+    margin-left: 2px;
+    opacity: 0.7;
+}
+
+.order-note {
+    margin: 10px 0 0;
+    color: #92978f;
+    font-size: 10px;
+    text-align: center;
+}
+
+.product-perks {
+    display: grid;
+    gap: 12px;
+    margin-top: 26px;
+    padding-top: 19px;
+    border-top: 1px solid #e1e4dc;
+}
+
+.product-perks > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #737c73;
+    font-size: 10px;
+}
+
+.perk-icon {
+    width: 21px;
+    height: 21px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #dfe3da;
+    border-radius: 50%;
+    color: #4c6251;
+    font-size: 11px;
+}
+
+.site-footer {
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #e5e7df;
+    color: #92978f;
+    font-size: 10px;
+}
+
+.site-footer a {
+    margin-left: 4px;
+    color: #445348;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #bc4b36;
+    outline-offset: 3px;
+}
+
+@media (max-width: 850px) {
+    .site-header {
+        padding: 0 5%;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .product-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 0.9fr);
+        gap: 38px;
+    }
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        height: 68px;
+    }
+
+    .header-note {
+        display: none;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .breadcrumbs {
+        padding: 22px 0 17px;
+    }
+
+    .product-layout {
+        grid-template-columns: 1fr;
+        gap: 29px;
+        padding-bottom: 36px;
+    }
+
+    .product-image {
+        aspect-ratio: 1.05;
+    }
+
+    .product-details {
+        padding: 0 2px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .product-intro {
+        margin-top: 13px;
+    }
+
+    .site-footer {
+        min-height: 60px;
+        gap: 15px;
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 380px) {
+    .brand {
+        font-size: 15px;
+    }
+
+    .header-link {
+        font-size: 10px;
+    }
+
+    .purchase-row {
+        gap: 7px;
+    }
+
+    .quantity-control {
+        flex-basis: 98px;
+    }
+
+    .whatsapp-field {
+        grid-template-columns: 1fr minmax(135px, 0.9fr);
+    }
+
+    .btn-whatsapp {
+        gap: 6px;
+        padding: 0 9px;
+        font-size: 10px;
+    }
+}
