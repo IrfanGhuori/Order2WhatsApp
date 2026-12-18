@@ -54,8 +54,8 @@ a {
 }
 
 .brand-mark {
-    width: 30px;
-    height: 30px;
+       width: 52px;
+    height: 50px;
     display: grid;
     place-items: center;
     border-radius: 50%;
