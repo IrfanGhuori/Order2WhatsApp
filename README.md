@@ -1,4 +1,4 @@
-# Order2WhatsAppp
+# Order2WhatsApp
 
 A product order page that opens a prefilled WhatsApp message after the customer confirms the order.
 The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.html` loads it from jsDelivr.
