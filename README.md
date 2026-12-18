@@ -68,5 +68,6 @@ Order2WhatsApp({
 All options are optional. `url: 'auto'` uses the current page URL. `image` is used for the preview only; WhatsApp receives a text message and page link, not an image attachment. When `success` is provided, the browser navigates there after opening WhatsApp.
 
 ## Author
+<a href="https://www.buymeacoffee.com/irfanghuori" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 [Irfan Ghuori](https://github.com/IrfanGhuori/Order2WhatsAppp)
