@@ -24,7 +24,7 @@ You do not need to call `Order2WhatsApp({...})` for the regular product page. Th
 | Product name | `#product-name` | Element text |
 | Price | `.price` | `data-price` first, then visible text |
 | Description | `.product-intro` | Element text |
-| Category | `.eyebrow` | Text after the final `·` |
+| Category | `.category` | Text after the final `·` |
 | Product image | `.product-image` | Image `src` |
 | Size | `.size-option[aria-pressed="true"]` | `data-size` |
 | Color | `.color-swatch[aria-pressed="true"]` | `data-color` |

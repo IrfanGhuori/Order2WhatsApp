@@ -38,7 +38,7 @@ function getOrderDetails(options) {
     const size = settings.size || (selectedSize && selectedSize.dataset.size) || '';
     const quantity = settings.quantity || (quantityInput && quantityInput.value) || '1';
     const url = settings.url && settings.url !== 'auto' ? settings.url : window.location.href;
-    const categories = settings.categories || getElementText('.eyebrow').split('·').pop().trim();
+    const categories = settings.categories || getElementText('.category').split('·').pop().trim();
 
     return {
         productName: settings.productName || (productNameElement ? (productNameElement.innerText || productNameElement.textContent).replace(/\s+/g, ' ').trim() : '') || document.title,
