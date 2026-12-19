@@ -14,6 +14,22 @@ The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script src="https://cdn.jsdelivr.net/gh/IrfanGhuori/Order2WhatsApp@main/src/script.js"></script>
 ```
+## you using CDN
+```code
+<script>
+    (function () {
+        var orderButton = document.getElementById('order-button');
+        if (!orderButton) {
+            return;
+        }
+
+        orderButton.addEventListener('click', function (event) {
+            event.stopImmediatePropagation();
+            window.Order2WhatsApp({ sendTo: '923472698544' });
+        }, true);
+    })();
+</script>
+```
 
 
 ### 1. Set the store's WhatsApp number
