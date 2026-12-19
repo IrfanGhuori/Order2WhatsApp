@@ -7,6 +7,14 @@ The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.
 
 [Visit Demo ](https://irfanghuori.github.io/Order2WhatsAppp/)
 
+## CDN
+```code
+<script src="https://cdn.jsdelivr.net/gh/IrfanGhuori/Order2WhatsApp@main/src/style.css"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/gh/IrfanGhuori/Order2WhatsApp@main/src/script.js"></script>
+```
+
 
 ### 1. Set the store's WhatsApp number
 
