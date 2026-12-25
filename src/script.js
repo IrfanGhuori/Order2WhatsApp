@@ -4,7 +4,7 @@
  * Copyright (c) 2026 Irfan Ghuori
  * Licensed under GPL-3.0-only. See LICENSE.
  */
-const STORE_WHATSAPP_NUMBER = '923123190902';
+const STORE_WHATSAPP_NUMBER = '9231xxxxxxxx';
 
 function getWhatsAppNumber(value) {
     return String(value || '').replace(/\D/g, '');
