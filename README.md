@@ -37,7 +37,7 @@ The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.
 Edit `STORE_WHATSAPP_NUMBER` near the top of `src/script.js`. Use digits only, including the country code, with no `+`, spaces, or punctuation:
 
 ```js
-const STORE_WHATSAPP_NUMBER = '923123190902';
+const STORE_WHATSAPP_NUMBER = '92312xxxxxx';
 ```
 
 The number is part of the `wa.me` link opened by the browser, so it is not secret in a static site.
