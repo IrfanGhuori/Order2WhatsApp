@@ -5,7 +5,7 @@ The order flow uses SweetAlert2 for validation and confirmation dialogs; `index.
 
 ## Setup tutorial
 
-[Visit Demo ](https://irfanghuori.github.io/Order2WhatsAppp/)
+[Visit Demo ](https://irfanghuori.github.io/Order2WhatsApp/)
 
 ## CDN
 ```code
